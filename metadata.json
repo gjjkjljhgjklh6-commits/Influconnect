@@ -1,0 +1,6 @@
+{
+  "name": "InfluConnect",
+  "description": "Plataforma en Santa Cruz de la Sierra, Bolivia, que conecta empresas y emprendedores con influencers, fotógrafos y editores de video con pago protegido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
